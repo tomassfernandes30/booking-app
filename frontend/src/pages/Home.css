@@ -1,0 +1,242 @@
+.home {
+  background: #f2f2f2;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600&q=80') center/cover no-repeat;
+  padding: 80px 0 60px;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,53,128,0.82) 0%, rgba(0,70,173,0.65) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.hero-title {
+  color: white;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.2;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+  color: rgba(255,255,255,0.9);
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+/* Sections */
+.section {
+  padding: 48px 0;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.section-subtitle {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+/* Destinations */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.destination-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4/3;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.destination-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.destination-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.destination-card:hover .destination-image {
+  transform: scale(1.05);
+}
+
+.destination-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 60%);
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 18px;
+  color: white;
+}
+
+.destination-emoji {
+  font-size: 24px;
+}
+
+.destination-city {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.destination-country {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* Featured hotels */
+.featured-hotels {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.see-all-wrap {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.see-all-btn {
+  background: white;
+  color: #003580;
+  border: 2px solid #003580;
+  padding: 12px 32px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.15s;
+}
+
+.see-all-btn:hover {
+  background: #003580;
+  color: white;
+}
+
+/* Promo Banner */
+.promo-banner {
+  background: linear-gradient(135deg, #003580, #0046ad);
+  padding: 48px 0;
+  margin: 0;
+}
+
+.promo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.promo-text h2 {
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.promo-text p {
+  color: rgba(255,255,255,0.85);
+  font-size: 15px;
+  max-width: 480px;
+  margin-bottom: 20px;
+}
+
+.promo-btn {
+  background: #febb02;
+  color: #003580;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.15s;
+}
+
+.promo-btn:hover {
+  background: #f5a623;
+}
+
+.promo-illustration {
+  font-size: 80px;
+  flex-shrink: 0;
+}
+
+/* Property types */
+.property-types {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.property-type-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.property-type-card:hover {
+  border-color: #003580;
+  box-shadow: 0 2px 8px rgba(0,53,128,0.15);
+}
+
+.property-icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.property-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.property-count {
+  font-size: 13px;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .hero-title { font-size: 28px; }
+  .hero-subtitle { font-size: 15px; }
+  .destinations-grid { grid-template-columns: repeat(2, 1fr); }
+  .property-types { grid-template-columns: repeat(2, 1fr); }
+  .promo-inner { flex-direction: column; }
+  .promo-illustration { display: none; }
+}
